@@ -9,9 +9,9 @@
 
 
 
-- 🌱 I’m currently learning **Cloud Computing**
+- 🌱 I’m currently learning **Linux**
 
-- 🤝 I’m looking for help with **Cloud Computing**
+- 🤝 I’m looking for help with **Linux**
 
 - 👨‍💻 All of my projects are available at [https://github.com/ASHTAD123?tab=repositories](https://github.com/ASHTAD123?tab=repositories)
 
