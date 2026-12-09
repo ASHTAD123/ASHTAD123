@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm ASHTAD </h1>
-<h3 align="center">Passionate in I.T </h3>
+<h3 align="center">Passion #root </h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=ashtad123&label=Profile%20views&color=0e75b6&style=flat" alt="ashtad123" /> </p>
 
