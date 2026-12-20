@@ -11,9 +11,9 @@
 
 
 
-- 🌱 I’m currently learning **Linux**
+- 🌱 I’m currently learning **Linux System Administration**
 
-- 🤝 I’m looking for help with **Linux**
+  - 🤝 I’m looking for help with **RHCA Certification**
 
 - 👨‍💻 All of my projects are available at [https://github.com/ASHTAD123?tab=repositories](https://github.com/ASHTAD123?tab=repositories)
 
